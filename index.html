@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Enat 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- LOCK SCREEN -->
+    <div id="lock-screen" class="screen">
+        <div class="glow-card lock-card">
+            <div class="floating-heart"><i class="fa-solid fa-heart"></i></div>
+            <h2 class="title-glow">Secret Vault For Enat</h2>
+            <p class="subtitle">Enter our special passcode 🔑</p>
+            <div class="input-box">
+                <input type="password" id="passcode-input" placeholder="Passcode">
+                <button onclick="checkPasscode()"><i class="fa-solid fa-key"></i> Open</button>
+            </div>
+            <p id="error-msg" class="error"></p>
+        </div>
+    </div>
+
+    <!-- MAIN SURPRISE SCREEN -->
+    <div id="main-screen" class="screen hidden">
+        <div class="main-wrapper">
+            <h1 class="master-title">For My Everything Enat ❤️</h1>
+            <p class="instruction">Tap each card to unlock what's hidden inside...</p>
+
+            <div class="cards-layout">
+
+                <!-- CARD 1: Align Left -->
+                <div class="interactive-card align-left slide-left" onclick="toggleCard(this)">
+                    <div class="card-header">
+                        <span class="badge badge-1"><i class="fa-solid fa-cake-candles"></i> Chapter 01</span>
+                        <h3>Happy 17th Birthday Enat!</h3>
+                        <span class="expand-icon"><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="card-body">
+                        <div class="content-inner">
+                            <p>I know July 9th has already passed, and I am deeply sorry for not making a big gesture or celebrating it properly on your actual birthday. Please know that it wasn’t because I forgot—I could never forget a day as important as the one you came into this world. Your 17th year is a huge milestone, and you deserve all the love, happiness, and sweetness in the world, Enat. I hope this small surprise brings a big smile to your face today! ❤️</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2: Align Right -->
+                <div class="interactive-card align-right slide-right" onclick="toggleCard(this)">
+                    <div class="card-header">
+                        <span class="badge badge-2"><i class="fa-solid fa-rose"></i> Chapter 02</span>
+                        <h3>You Are My Everything</h3>
+                        <span class="expand-icon"><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="card-body">
+                        <div class="content-inner">
+                            <p>From the bottom of my heart, Enat, I want you to know how much you mean to me. No distance, time, or busy schedule can ever change the deep feelings I hold for you. You bring pure peace, happiness, and comfort into my life. Every single conversation we have, every message we share, and every moment spent talking with you is easily the best part of my day.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 3: Align Left -->
+                <div class="interactive-card align-left slide-left" onclick="toggleCard(this)">
+                    <div class="card-header">
+                        <span class="badge badge-3"><i class="fa-solid fa-star"></i> Chapter 03</span>
+                        <h3>Under The Same Sky</h3>
+                        <span class="expand-icon"><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="card-body">
+                        <div class="content-inner">
+                            <p>Even when we are physically apart, Enat, I take comfort in knowing that we are looking at the exact same sky every single day. I promise to always stand by your side, support your biggest dreams, encourage you through every challenge, and always be your safest place and strongest support system whenever you need me.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 4: Featured Center Card -->
+                <div class="interactive-card align-center featured-card slide-up" onclick="toggleCard(this)">
+                    <div class="card-header">
+                        <span class="badge badge-4"><i class="fa-solid fa-infinity"></i> Final Chapter</span>
+                        <h3>My Promise & Our Future</h3>
+                        <span class="expand-icon"><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="card-body">
+                        <div class="content-inner">
+                            <p>Looking ahead, I feel so blessed to have you in my life, Enat. You are truly my person, the only one who holds my heart. I genuinely look forward to all the beautiful days, memories, and achievements we will share together in the future. Thank you for being your wonderful self, for your kindness, and for being my everything. Happy 17th Birthday once again Enat! 🥂✨</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
